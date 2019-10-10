@@ -27,17 +27,8 @@ We were inspired from the UMKC pathway for the services to provide in our online
 We spent about 15days to make this portal after learning the MEAN and angular cli because we dont have any prior knowledge about the MEAN stack. 
 
 ### Workflow:
- 
 
-
-
-
-
-
-
-
-
-
+![](https://github.com/srikarpavan/web_lab1-project/blob/master/docs/workflow.PNG)
 
 
 ### DATABASE AND CONNECTION ESTABLISH:
